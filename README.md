@@ -10,19 +10,18 @@ I design practical AI systems and business automations: tools that connect conte
 ## Selected work
 
 ### Social Brain — social publishing and community operations
-An operating content workflow built around editorial planning, approval states and scheduled publishing. Evidence in the working system includes a Threads publishing calendar, published post records and synced post insights. The workflow supports content planning, approval, publishing status and performance review. Broader memory and intelligence features are still evolving; this portfolio does not present them as finished capabilities.
+An operating content workflow built around editorial planning, approval states and scheduled publishing. The working system includes a Threads publishing calendar, published post records and synced post insights. Broader memory and intelligence features are still evolving.
 
-**Status:** operational publishing workflow; product expansion in development.  
-**Public demo:** not available. Examples and records are not published here to protect account and operational data.
+**Status:** operational private publishing workflow; product expansion in development.  
+**Case study:** [read the sanitized Social Brain overview](https://github.com/ammagroup/social-brain-case-study). The separate buyer-experience demo is simulation-only; it does not publish to Threads or connect external services.
 
 ### Hospitality CRM and booking workflows
 Work on hospitality-focused guest communication, lead tracking and reservation operations, including reusable guest-reply materials and CRM/workbench prototypes.
 
-**Status:** prototypes and workflow designs; deployment scope varies by project.  
-**Public demo:** not available.
+**Status:** prototypes and workflow designs; deployment scope varies by project. No public demo yet.
 
 ### Business automation and integrations
-I build workflow concepts that connect business processes with APIs and tools such as Google Workspace and n8n where appropriate. Public, sanitized implementation examples will be added when they can be shared safely.
+I build workflow concepts that connect business processes with APIs and tools such as Google Workspace and n8n where appropriate.
 
 **Status:** project work in progress; no client data, credentials or private workflow exports are included here.
 
